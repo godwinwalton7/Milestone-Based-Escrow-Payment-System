@@ -160,7 +160,6 @@
     (ok project-id)
   )
 )
-
 ;; Add Milestone
 (define-public (add-milestone
   (project-id uint)
