@@ -199,7 +199,6 @@
     (ok milestone-id)
   )
 )
-
 ;; Deposit Funds to Escrow
 (define-public (deposit-funds (project-id uint) (amount uint))
   (let
