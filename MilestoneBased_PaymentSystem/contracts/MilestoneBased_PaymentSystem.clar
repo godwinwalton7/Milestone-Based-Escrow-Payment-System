@@ -113,7 +113,6 @@
     )
   )
 )
-
 ;; Project Creation
 (define-public (create-project
   (contractor principal)
