@@ -479,7 +479,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw Remaining Funds (Client)
 (define-public (withdraw-funds (project-id uint))
   (let
