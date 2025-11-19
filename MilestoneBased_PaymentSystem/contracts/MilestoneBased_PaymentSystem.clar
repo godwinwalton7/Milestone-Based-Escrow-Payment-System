@@ -252,7 +252,6 @@
     (ok true)
   )
 )
-
 ;; Approve Milestone (Client)
 (define-public (approve-milestone (project-id uint) (milestone-id uint))
   (let
