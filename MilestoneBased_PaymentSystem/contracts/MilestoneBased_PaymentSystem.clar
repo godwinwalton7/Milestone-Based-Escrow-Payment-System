@@ -356,7 +356,6 @@
     (ok true)
   )
 )
-
 ;; Raise Dispute
 (define-public (raise-dispute (project-id uint) (reason (string-ascii 500)))
   (let
