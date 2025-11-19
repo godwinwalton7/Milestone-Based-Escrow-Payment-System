@@ -395,7 +395,6 @@
     (ok true)
   )
 )
-
 ;; Resolve Dispute (Arbiter)
 (define-public (resolve-dispute 
   (project-id uint) 
