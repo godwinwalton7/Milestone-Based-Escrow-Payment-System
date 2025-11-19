@@ -457,7 +457,6 @@
     (ok true)
   )
 )
-
 ;; Complete Project
 (define-public (complete-project (project-id uint))
   (let
