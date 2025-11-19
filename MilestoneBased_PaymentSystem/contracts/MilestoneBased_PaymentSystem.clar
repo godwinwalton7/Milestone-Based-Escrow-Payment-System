@@ -278,7 +278,6 @@
     (ok true)
   )
 )
-
 ;; Reject Milestone (Client)
 (define-public (reject-milestone 
   (project-id uint) 
