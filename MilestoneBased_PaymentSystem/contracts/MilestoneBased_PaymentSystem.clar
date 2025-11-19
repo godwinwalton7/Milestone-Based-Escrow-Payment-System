@@ -222,7 +222,6 @@
     (ok true)
   )
 )
-
 ;; Submit Milestone (Contractor)
 (define-public (submit-milestone
   (project-id uint)
